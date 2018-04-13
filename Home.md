@@ -1,6 +1,6 @@
 Welcome to the YARA-Fundamentals wiki!
 
-'''
+```
 rule my_example : tag1 tag2 tag3 
 {
  meta:
@@ -14,4 +14,4 @@ rule my_example : tag1 tag2 tag3
   $a or ( $b and $c) 
 }
 
-'''
+```
