@@ -12,7 +12,7 @@ rule HelloRule2    // This is an example
 This rule will be active when either string is found.
 As you can see, you can also add comments.
 
-# Hexadecimal Strings 
+#  Hexadecimal Strings 
 
 Wildcards
 Acceptable uses for hex-strings are wildcards, which are represented with a "?" mark.
