@@ -11,7 +11,7 @@ rule KimPossible
        $alert_string
 }
 ```
-One can also use the following escape sequences, just like in C:
+**One can also use the following escape sequences, just like in C:**
 
 **\* **Double Quotes
 ** Backslash
