@@ -14,9 +14,7 @@ As you can see, you can also add comments.
 
 **Hexadecimal Strings**
 
-**Wildcards**
-
-Acceptable uses for hex-strings are wildcards, which are represented with a "?" mark.
+**Wildcards** Acceptable uses for hex-strings are wildcards, which are represented with a "?" mark.
 
  
 ```
